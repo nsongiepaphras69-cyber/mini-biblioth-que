@@ -1,0 +1,29 @@
+{
+  "books": [
+    {
+      "id": "livre-1",
+      "title": "Le Petit Prince",
+      "author": "Antoine de Saint-Exupéry",
+      "description": "Un aviateur rencontre un jeune voyageur venu d’une autre planète."
+    },
+    {
+      "id": "livre-2",
+      "title": "Les Misérables",
+      "author": "Victor Hugo",
+      "description": "Un roman qui suit le parcours de Jean Valjean dans la France du XIXe siècle."
+    },
+    {
+      "id": "livre-3",
+      "title": "Jane Eyre",
+      "author": "Charlotte Brontë",
+      "description": "Le récit d’une jeune femme qui cherche son indépendance et sa place dans le monde."
+    },
+    {
+      "title": "le corbeau et le renard",
+      "author": "epaphras",
+      "description": "un livre sur la confiance",
+      "id": "gIuHDn2hzC8"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
